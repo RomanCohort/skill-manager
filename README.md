@@ -2,8 +2,8 @@
 
 > 智能技能管理系统 for Claude Code
 
-[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/yourusername/skill-manager)
-[![Status](https://img.shields.io/badge/status-Phase%201%20Complete-green.svg)](https://github.com/yourusername/skill-manager)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/RomanCohort/skill-manager)
+[![Status](https://img.shields.io/badge/status-Phase%201%20Complete-green.svg)](https://github.com/RomanCohort/skill-manager)
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://python.org)
 
 ## 简介
@@ -23,9 +23,12 @@ Skill Manager System 是一个智能技能管理系统，用于 Claude Code 的 
 ### 安装
 
 ```bash
-cd ~/.claude/skill-manager
+git clone https://github.com/RomanCohort/skill-manager.git
+cd skill-manager
 python skill_manager.py scan
 ```
+
+如果这份代码已经放在 `~/.claude/skill-manager`，直接在那个目录运行扫描即可。
 
 ### 启用自动激活
 
@@ -182,7 +185,7 @@ cat ~/.claude/skill-manager/data/config.json
 
 ## 许可证
 
-MIT License
+见 [LICENSE](LICENSE)。当前许可证是 MITNC-1.0。
 
 ## 作者
 
